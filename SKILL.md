@@ -1,7 +1,7 @@
 ---
 name: nrp-threat-model
 description: >
-  Executable run plan (noizu.run-plan/v1) that produces a threat model for a target
+  Executable run plan (nrp.run-plan/v1) that produces a threat model for a target
   repo, system, or URL: scope record, decomposition into trust boundaries, STRIDE
   enumeration across all six categories, a validator-checked likelihood-x-impact risk
   register, a hardening checklist with OWASP/control mappings or user-approved risk
@@ -19,7 +19,7 @@ every threat scored by a fixed matrix a validator recomputes, and no High/Critic
 risk left without a mitigation mapped to a control standard or a written,
 user-approved acceptance.
 
-The normative contract is `plan.yaml` (schema `noizu.run-plan/v1`). The runner
+The normative contract is `plan.yaml` (schema `nrp.run-plan/v1`). The runner
 validates it, collects inputs, executes steps in order, enforces milestone gates, and
 supports crash-safe resume.
 

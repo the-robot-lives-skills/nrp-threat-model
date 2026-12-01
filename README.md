@@ -1,6 +1,6 @@
 # nrp-threat-model
 
-Executable run plan (noizu.run-plan/v1) that produces a threat model for a target repo, system, or URL: scope record, decomposition into trust boundaries, STRIDE enumeration across all six categories, a validator-checked likelihood-x-impact risk register, a hardening checklist with OWASP/control mappings or user-approved risk acceptances, and a sign-off report.
+Executable run plan (nrp.run-plan/v1) that produces a threat model for a target repo, system, or URL: scope record, decomposition into trust boundaries, STRIDE enumeration across all six categories, a validator-checked likelihood-x-impact risk register, a hardening checklist with OWASP/control mappings or user-approved risk acceptances, and a sign-off report.
 
 ## Install
 

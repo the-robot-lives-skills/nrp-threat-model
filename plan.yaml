@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-threat-model
 title: Threat Model — Scope, Enumerate, Score, Harden, Sign Off
 description: >-
